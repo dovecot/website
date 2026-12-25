@@ -9,7 +9,7 @@
 	// Filtered advisories
 	let filteredAdvisories = $derived(advisories.filter(adv =>
 		(selectedFilter === 'all' || adv.severity === selectedFilter) &&
-		[adv.id, adv.title, adv.description].some(f => f.toLowerCase().includes(searchQuery.toLowerCase()))
+		[adv.id, adv.description].some(f => f.toLowerCase().includes(searchQuery.toLowerCase()))
 	));
 </script>
 
