@@ -7,12 +7,12 @@
 		githubUrl = 'https://github.com/dovecot/website/',
 		contactUrl,
 		proUrl = ''
-	} = $props<{
+	}: {
 		copyrightName?: string;
 		githubUrl?: string;
 		contactUrl?: Href;
 		proUrl?: string;
-	}>();
+	} = $props();
 </script>
 
 <footer class="bg-surface-container-lowest border-t border-outline-variant/30 transition-colors duration-300 w-full">

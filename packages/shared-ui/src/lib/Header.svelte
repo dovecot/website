@@ -14,7 +14,7 @@
 		logoImgClass = 'h-8 w-auto',
 		navItems = [],
 		githubUrl = 'https://github.com/dovecot/core/'
-	} = $props<{
+	}: {
 		logoSrc: any;
 		logoAlt?: string;
 		logoTitle?: string;
@@ -24,7 +24,7 @@
 		logoImgClass?: string;
 		navItems: NavItem[];
 		githubUrl?: string;
-	}>();
+	} = $props();
 
 	let mobileMenuOpen = $state(false);
 	let mobileNavRef: HTMLElement | undefined = $state();

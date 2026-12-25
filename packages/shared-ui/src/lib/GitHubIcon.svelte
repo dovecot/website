@@ -1,5 +1,5 @@
 <script lang="ts">
-	let { iconClass = 'w-6 h-6 fill-current' } = $props<{ iconClass?: string }>();
+	let { iconClass = 'w-6 h-6 fill-current' }: { iconClass?: string } = $props();
 </script>
 
 <svg class={iconClass} viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">

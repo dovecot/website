@@ -1,10 +1,10 @@
 <script lang="ts">
 	import Icon from './Icon.svelte';
-	let { label, code, ariaLabel = 'Copy Code' } = $props<{
+	let { label, code, ariaLabel = 'Copy Code' }: {
 		label: string;
 		code: string;
 		ariaLabel?: string;
-	}>();
+	} = $props();
 
 	let copied = $state(false);
 
