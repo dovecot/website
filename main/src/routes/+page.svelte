@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import newsData from '$lib/data/news.json';
+	import newsData from '#lib/data/news.json';
 	const updates = newsData.slice(0, 3);
 
-	import logoSrc from '$lib/assets/logo.png?enhanced';
+	import logoSrc from '#lib/assets/logo.png?enhanced';
 	import { GitHubIcon, Hero, Icon } from '@dovecot/shared-ui';
 
-	import proLogoSrc from '$lib/assets/pro-logo.png?enhanced';
+	import proLogoSrc from '#lib/assets/pro-logo.png?enhanced';
 </script>
 
 {#snippet heroTitle()}

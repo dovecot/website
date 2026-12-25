@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import releases from '$lib/data/releases.json';
-	import pgpKeys from '$lib/data/pgp-keys.json';
+	import releases from '#lib/data/releases.json';
+	import pgpKeys from '#lib/data/pgp-keys.json';
 	import { GitHubIcon, Icon } from '@dovecot/shared-ui';
 </script>
 

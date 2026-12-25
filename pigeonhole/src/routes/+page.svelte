@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import artworkSrc from '$lib/assets/pigeonhole_artwork.jpg?enhanced';
+	import artworkSrc from '#lib/assets/pigeonhole_artwork.jpg?enhanced';
 	import { GitHubIcon, Hero, Icon, type IconName } from '@dovecot/shared-ui';
-	import rawFeatures from '$lib/data/features.json';
+	import rawFeatures from '#lib/data/features.json';
 
 	const features = rawFeatures;
 </script>

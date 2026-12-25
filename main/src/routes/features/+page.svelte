@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon, type IconName } from '@dovecot/shared-ui';
-	import features from '$lib/data/features.json';
+	import features from '#lib/data/features.json';
 </script>
 
 <svelte:head>

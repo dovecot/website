@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from '@dovecot/shared-ui';
-	import advisories from '$lib/data/security.json';
+	import advisories from '#lib/data/security.json';
 
 	let selectedFilter = $state('all');
 	let searchQuery = $state('');
@@ -83,7 +83,7 @@
 		<div class="bg-gradient-to-r from-[#0e0d10] via-[#2d1543] to-[#3c036d] relative overflow-hidden rounded-2xl p-6 mb-12 max-w-4xl mx-auto">
 			<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#861be4]/20 via-transparent to-transparent pointer-events-none"></div>
 			<div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden">
-				<enhanced:img alt="" class="w-[200px] opacity-[0.06] blur-[1px] select-none" src="$lib/assets/pro-logo.png" />
+				<enhanced:img alt="" class="w-[200px] opacity-[0.06] blur-[1px] select-none" src="#lib/assets/pro-logo.png" />
 			</div>
 			<div class="relative z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
 				<div class="flex-1">

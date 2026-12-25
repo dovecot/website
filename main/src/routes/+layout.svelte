@@ -1,7 +1,7 @@
 <script lang="ts">
 	import './layout.css';
 	import { SiteLayout } from '@dovecot/shared-ui';
-	import logoSrc from '$lib/assets/logo_only.png?enhanced';
+	import logoSrc from '#lib/assets/logo_only.png?enhanced';
 	import { base } from '$app/paths';
 	import { page } from '$app/state';
 

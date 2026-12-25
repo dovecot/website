@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from '@dovecot/shared-ui';
-	import newsItems from '$lib/data/news.json';
+	import newsItems from '#lib/data/news.json';
 	import { page } from '$app/state';
 
 

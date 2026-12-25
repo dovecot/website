@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import repoData from '$lib/data/repositories.json';
-	import packageCategories from '$lib/data/package-categories.json';
-	import pgpData from '$lib/data/pgp-keys.json';
+	import repoData from '#lib/data/repositories.json';
+	import packageCategories from '#lib/data/package-categories.json';
+	import pgpData from '#lib/data/pgp-keys.json';
 	import { CodeBlock, Icon, type IconName } from '@dovecot/shared-ui';
 
 	import type { Snippet } from 'svelte';
