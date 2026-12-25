@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { base, resolve } from '$app/paths';
 	import releases from '#lib/data/releases.json';
 	import pgpKeys from '#lib/data/pgp-keys.json';
 	import { GitHubIcon, Icon } from '@dovecot/shared-ui';
@@ -32,7 +32,7 @@
 			<div>
 				<h3 class="font-headline-md text-sm font-bold text-amber-800 mb-1">Community Support Notice</h3>
 				<p class="font-body-md text-xs text-amber-700 leading-relaxed">
-					Packages are provided as a benefit to the community. They are provided with no official support, warranty, or SLAs. See <a href="{base}/support" class="link-subtle font-bold">Community support options</a>.
+					Packages are provided as a benefit to the community. They are provided with no official support, warranty, or SLAs. See <a href={resolve('/support')} class="link-subtle font-bold">Community support options</a>.
 				</p>
 			</div>
 		</div>

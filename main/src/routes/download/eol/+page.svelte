@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from '@dovecot/shared-ui';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import RepoSection from '../RepoSection.svelte';
 </script>
 
@@ -15,7 +15,7 @@
 			<div class="flex items-center justify-center gap-3 mb-4">
 				<a
 					class="inline-flex items-center text-primary font-semibold hover:text-primary-container transition-colors"
-					href="{base}/download"
+					href={resolve('/download')}
 				>
 					<Icon name="arrow_back" class="mr-1 text-sm" />
 					Back to Download
@@ -43,7 +43,7 @@
 					</a>.
 					Dovecot CE 2.3 no longer receives security patches or bug fixes.
 					We strongly recommend upgrading to
-					<a class="text-primary font-semibold hover:text-primary-container transition-colors" href="{base}/download">Dovecot CE 2.4</a>
+					<a class="text-primary font-semibold hover:text-primary-container transition-colors" href={resolve('/download')}>Dovecot CE 2.4</a>
 					as soon as possible.
 				</p>
 			</div>

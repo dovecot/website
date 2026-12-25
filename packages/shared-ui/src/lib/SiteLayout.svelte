@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Header from './Header.svelte';
 	import Footer from './Footer.svelte';
+	import type { Href, NavItem } from './links.js';
 	import type { Snippet } from 'svelte';
 
 	export interface SiteLayoutProps {
@@ -11,10 +12,10 @@
 		logoTitleClass?: string;
 		logoSubtitleClass?: string;
 		logoImgClass?: string;
-		navItems: Array<{ name: string; href: string; target?: string }>;
+		navItems: NavItem[];
 		githubUrl: string;
 		copyrightName?: string;
-		contactUrl?: string;
+		contactUrl?: Href;
 		proUrl?: string;
 	}
 
@@ -29,7 +30,7 @@
 		navItems,
 		githubUrl,
 		copyrightName = 'Open-Xchange Oy',
-		contactUrl = '',
+		contactUrl,
 		proUrl = '',
 		children
 	}: SiteLayoutProps & { children: Snippet } = $props();

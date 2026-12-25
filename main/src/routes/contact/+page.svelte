@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Icon } from '@dovecot/shared-ui';
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 </script>
 
 <svelte:head>
@@ -34,7 +34,7 @@
 
 		<div class="text-center mt-12 bg-surface-container-low p-6 rounded-xl border border-outline-variant/40">
 			<p class="font-semibold mb-2 text-lg text-on-background">Looking for technical help?</p>
-			<a href="{base}/support" class="inline-flex items-center gap-1.5 bg-primary text-on-primary text-sm font-semibold px-4 py-2 rounded-lg hover:bg-primary/95 transition-colors">
+			<a href={resolve('/support')} class="inline-flex items-center gap-1.5 bg-primary text-on-primary text-sm font-semibold px-4 py-2 rounded-lg hover:bg-primary/95 transition-colors">
 				<Icon name="contact_support" class="text-sm" />
 				Go to Support Page
 			</a>

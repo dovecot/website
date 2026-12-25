@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { GitHubIcon, Icon } from '@dovecot/shared-ui';
 </script>
 
@@ -58,7 +58,7 @@
 					Submit Issue via Mailing List
 				</a>
 				<a
-					href="{base}/security"
+					href={resolve('/security')}
 					class="w-full md:w-auto inline-flex items-center justify-center bg-error hover:bg-error/90 text-white font-semibold px-6 py-3 rounded-lg shadow transition-colors cursor-pointer"
 				>
 					Security Reports

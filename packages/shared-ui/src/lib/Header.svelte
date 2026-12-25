@@ -1,14 +1,8 @@
 <script lang="ts">
 	import Icon from './Icon.svelte';
 	import { page } from '$app/state';
-	import { base } from '$app/paths';
 	import GitHubIcon from './GitHubIcon.svelte';
-
-	interface NavItem {
-		name: string;
-		href: string;
-		target?: string;
-	}
+	import { resolveHref, type NavItem } from './links.js';
 
 	let {
 		logoSrc,
@@ -45,10 +39,6 @@
 				firstLink?.focus();
 			}, 0);
 		}
-	}
-
-	function resolveHref(href: string) {
-		return /^https?:/.test(href) ? href : `${base}${href}`;
 	}
 </script>
 

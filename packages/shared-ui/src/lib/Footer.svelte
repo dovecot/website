@@ -1,22 +1,18 @@
 <script lang="ts">
-	import { base } from '$app/paths';
 	import GitHubIcon from './GitHubIcon.svelte';
+	import { resolveHref, type Href } from './links.js';
 
 	let {
 		copyrightName = 'Open-Xchange Oy',
 		githubUrl = 'https://github.com/dovecot/website/',
-		contactUrl = '',
+		contactUrl,
 		proUrl = ''
 	} = $props<{
 		copyrightName?: string;
 		githubUrl?: string;
-		contactUrl?: string;
+		contactUrl?: Href;
 		proUrl?: string;
 	}>();
-
-	function resolveHref(href: string) {
-		return /^https?:/.test(href) ? href : `${base}${href}`;
-	}
 </script>
 
 <footer class="bg-surface-container-lowest border-t border-outline-variant/30 transition-colors duration-300 w-full">

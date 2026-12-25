@@ -1,6 +1,6 @@
 <script lang="ts">
 	import './layout.css';
-	import { SiteLayout } from '@dovecot/shared-ui';
+	import { SiteLayout, type NavItem } from '@dovecot/shared-ui';
 	import logoSrc from '#lib/assets/pigeonhole_logo_only.png?enhanced';
 	import { base } from '$app/paths';
 	import { page } from '$app/state';
@@ -11,7 +11,7 @@
 
 	const jsonLdData = JSON.stringify({ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Pigeonhole", url: "https://pigeonhole.dovecot.org", description: "Sieve mail filtering and ManageSieve protocol support for Dovecot", sameAs: "https://github.com/dovecot/pigeonhole"});
 
-	const navItems = [
+	const navItems: NavItem[] = [
 		{ name: 'About', href: '/about' },
 		{ name: 'Download', href: '/download' },
 		{ name: 'Documentation', href: 'https://doc.dovecot.org/', target: '_blank' },

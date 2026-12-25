@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
+	import type { RouteId } from '$app/types';
 	import newsData from '#lib/data/news.json';
 	const updates = newsData.slice(0, 3);
 
@@ -18,7 +19,7 @@
 {#snippet heroActions()}
 		<a
 				class="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-on-primary font-body-md text-body-md font-semibold px-6 py-3 rounded-lg transition-colors shadow-sm cursor-pointer gap-2"
-				href="{base}/download"
+				href={resolve('/download')}
 			>
 				<Icon name="download" class="text-xl" />
 				Download
@@ -95,7 +96,7 @@
 	<div class="max-w-container-max mx-auto">
 		<div class="flex justify-between items-end mb-gutter">
 			<h2 class="font-headline-xl text-3xl md:text-4xl text-on-background font-extrabold tracking-tight">Latest Updates</h2>
-			<a class="hidden sm:inline-flex items-center text-primary font-semibold hover:text-primary-container transition-colors" href="{base}/news">
+			<a class="hidden sm:inline-flex items-center text-primary font-semibold hover:text-primary-container transition-colors" href={resolve('/news')}>
 				View all news <Icon name="arrow_forward" class="ml-1 text-sm" />
 			</a>
 		</div>
@@ -103,7 +104,7 @@
 			{#each updates as card}
 				<a
 					class="group flex flex-col justify-between bg-surface-bright rounded-xl p-gutter border border-outline-variant shadow-sm hover:shadow-md hover:border-primary transition-all duration-300 relative overflow-hidden"
-					href={card.href.startsWith('/') ? base + card.href : card.href}
+					href={card.href.startsWith('/') ? resolve(card.href as RouteId) : card.href}
 				>
 					{#if card.isSecurity}
 						<div class="absolute top-0 left-0 w-full h-1 bg-error"></div>
@@ -128,7 +129,7 @@
 			{/each}
 		</div>
 		<div class="mt-6 text-center sm:hidden">
-			<a class="inline-flex items-center text-primary font-semibold hover:text-primary-container transition-colors" href="{base}/news">
+			<a class="inline-flex items-center text-primary font-semibold hover:text-primary-container transition-colors" href={resolve('/news')}>
 				View all news <Icon name="arrow_forward" class="ml-1 text-sm" />
 			</a>
 		</div>

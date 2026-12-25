@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import artworkSrc from '#lib/assets/pigeonhole_artwork.jpg?enhanced';
 	import { GitHubIcon, Hero, Icon, type IconName } from '@dovecot/shared-ui';
 	import rawFeatures from '#lib/data/features.json';
@@ -20,7 +20,7 @@
 {#snippet heroActions()}
 		<a
 				class="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-on-primary font-body-md text-body-md font-semibold px-6 py-3 rounded-lg transition-colors shadow-sm cursor-pointer gap-2"
-				href="{base}/download"
+				href={resolve('/download')}
 			>
 				<Icon name="download" class="text-xl" />
 				Download

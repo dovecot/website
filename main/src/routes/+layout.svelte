@@ -1,13 +1,13 @@
 <script lang="ts">
 	import './layout.css';
-	import { SiteLayout } from '@dovecot/shared-ui';
+	import { SiteLayout, type NavItem } from '@dovecot/shared-ui';
 	import logoSrc from '#lib/assets/logo_only.png?enhanced';
 	import { base } from '$app/paths';
 	import { page } from '$app/state';
 
 	let { children } = $props();
 
-	const navItems = [
+	const navItems: NavItem[] = [
 		{ name: 'Features', href: '/features' },
 		{ name: 'Download', href: '/download' },
 		{ name: 'Documentation', href: 'https://doc.dovecot.org/', target: '_blank' },
