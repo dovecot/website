@@ -40,7 +40,7 @@
 					</div>
 					<h2 class="font-headline-lg text-xl text-on-background font-bold">Found a Security Bug?</h2>
 					<p class="font-body-md text-sm text-on-surface-variant leading-relaxed">
-						Do not report security issues via public mailing lists or public issues tracker. Please report vulnerabilities confidentially using our <a href={asset('gpgkeys/support.open-xchange.com.asc')} target="_blank" rel="noopener noreferrer">GPG encrypted</a> mailbox at <strong class="text-on-background">security@dovecot.org</strong> or via our YesWeHack Bug Bounty Program.
+						Do not report security issues via public mailing lists or public issues tracker. Please report vulnerabilities confidentially using our <a href={asset('gpgkeys/support.open-xchange.com.asc')} target="_blank" rel="noopener noreferrer" class="link-subtle font-bold">GPG encrypted</a> mailbox at <strong class="text-on-background">security@dovecot.org</strong> or via our YesWeHack Bug Bounty Program.
 					</p>
 				</div>
 				<div class="mt-6">
