@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { asset } from '$app/paths';
+	import type { AssetPath } from '$app/types';
 	import repoData from '#lib/data/repositories.json';
 	import packageCategories from '#lib/data/package-categories.json';
 	import pgpData from '#lib/data/pgp-keys.json';
@@ -71,7 +72,7 @@
 			<div class="flex justify-end">
 				{#if pgpKey.link}
 					<a
-						href={base + pgpKey.link}
+						href={asset(pgpKey.link as AssetPath)}
 						target="_blank"
 						rel="noopener noreferrer"
 						class="text-xs bg-primary/10 text-primary px-1.5 py-0.5 rounded font-semibold hover:underline"

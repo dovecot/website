@@ -2,7 +2,7 @@
 	import './layout.css';
 	import { SiteLayout, type NavItem } from '@dovecot/shared-ui';
 	import logoSrc from '#lib/assets/pigeonhole_logo_only.png?enhanced';
-	import { base } from '$app/paths';
+	import { asset } from '$app/paths';
 	import { page } from '$app/state';
 
 	let { children } = $props();
@@ -22,7 +22,7 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href="{base}/favicon.ico" />
+	<link rel="icon" href={asset('favicon.ico')} />
 	<link rel="canonical" href="{canonicalUrl}" />
 	<meta name="description" content="Pigeonhole adds Sieve mail filtering and the ManageSieve protocol to Dovecot. Securely compile and execute mail filters at delivery time." />
 	<meta property="og:title" content="Pigeonhole - Sieve Support for Dovecot" />

@@ -2,7 +2,7 @@
 	import './layout.css';
 	import { SiteLayout, type NavItem } from '@dovecot/shared-ui';
 	import logoSrc from '#lib/assets/logo_only.png?enhanced';
-	import { base } from '$app/paths';
+	import { asset } from '$app/paths';
 	import { page } from '$app/state';
 
 	let { children } = $props();
@@ -21,7 +21,7 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href="{base}/favicon.ico" />
+	<link rel="icon" href={asset('favicon.ico')} />
 	<title>Dovecot — The Secure, High Performance Email Backend</title>
 	<meta name="description" content="Dovecot is the world's most trusted open-source email server. Secure, fast, and fully standards-compliant IMAP and POP3 server." />
 

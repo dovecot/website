@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { base, resolve } from '$app/paths';
+	import { asset, resolve } from '$app/paths';
+	import type { AssetPath } from '$app/types';
 	import releases from '#lib/data/releases.json';
 	import pgpKeys from '#lib/data/pgp-keys.json';
 	import { GitHubIcon, Icon } from '@dovecot/shared-ui';
@@ -97,7 +98,7 @@
 							</span>
 							{#if key.link}
 								<a
-									href="{base}{key.link}"
+									href={asset(key.link as AssetPath)}
 									target="_blank"
 									rel="noopener noreferrer"
 									class="text-xs bg-primary/10 text-primary px-1.5 py-0.5 rounded font-semibold hover:underline"
